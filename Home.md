@@ -1,8 +1,8 @@
-Welcome to the Citizen_Science wiki!
+Welcome to the **Maker's Asylum Citizen Science** wiki!
 
-Each project will have its own wiki. Place links to those wikis here.
+_**NOTE: Each sub-project has its own wiki. Links to those wikis are placed below**_
 
-## **PROJECT RIVERWATCH**
+### **[PROJECT RIVERWATCH](https://github.com/MakersAsylumIndia/Citizen_Science/wiki/Project_RIVERWATCH)**
 
 **Who We Are**
 [Maker’s Asylum](https://makersasylum.com/) is a community makerspace that works at the intersection of education & open innovation. We are a team of makers, engineers, researchers and designers that thrive on learning, teaching and building. We love to make things and believe that great things happen when we build together as a community. We are deeply committed to building communities that share our vision of sharing knowledge and solving problems. When the global pandemic threw the world in turmoil, we pivoted, adapted, and embraced every opportunity, and catalyzed solutions that created a positive impact on the society at large.
