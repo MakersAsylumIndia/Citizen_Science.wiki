@@ -20,3 +20,7 @@ We believe the our open-source, citizen-science based R&D approach has the follo
 
 ### First Results
 Here's what the results of our first data collection exercise looks like.
+
+![First data results](https://github.com/MakersAsylumIndia/Citizen_Science/blob/main/Project_RiverWatch/images/RiverWatch_first_exercise_01.png)
+
+![First data results](https://github.com/MakersAsylumIndia/Citizen_Science/blob/main/Project_RiverWatch/images/RiverWatch_first_exercise_02.png)
