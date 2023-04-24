@@ -1,4 +1,4 @@
-**## Welcome to the PROJECT RIVERWATCH WIKI**
+## **Welcome to the PROJECT RIVERWATCH WIKI**
 
 **Water Quality Mapping Project**
 
