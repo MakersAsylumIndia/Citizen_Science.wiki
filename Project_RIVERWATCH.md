@@ -15,3 +15,8 @@ We believe the our open-source, citizen-science based R&D approach has the follo
 * Being open R&D, there are no intellectual property barriers. Open-source licensing will encourage collaboration.
 * Solutions can be replicated globally, since data and methodology will be publicly available.
 * Project will be carried out with scientific rigor without compromising quality over cost. A peer-review process will be adopted to evaluate and analyze every step of the project.
+
+***
+
+### First Results
+Here's what the results of our first data collection exercise looks like.
