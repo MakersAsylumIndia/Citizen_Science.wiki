@@ -1,5 +1,5 @@
 ## **Welcome to the PROJECT RIVERWATCH WIKI**
-![Project RiverWatch Logo](https://github.com/MakersAsylumIndia/Citizen_Science/blob/main/Project_RiverWatch/logo/riverwatch.png)
+![Project RiverWatch Logo](https://github.com/MakersAsylumIndia/Citizen_Science/blob/main/Project_RiverWatch/logo/new logo.png)
 
 **Water Quality Mapping Project**
 
