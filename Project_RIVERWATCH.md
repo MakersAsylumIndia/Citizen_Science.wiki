@@ -25,3 +25,12 @@ Here's what the results of our first data collection exercise looks like.
 ![First data results](https://github.com/MakersAsylumIndia/Citizen_Science/blob/main/Project_RiverWatch/images/RiverWatch_first_exercise_01.png)
 
 ![First data results](https://github.com/MakersAsylumIndia/Citizen_Science/blob/main/Project_RiverWatch/images/RiverWatch_first_exercise_02.png)
+
+***
+
+### Welcome the Interns !!
+It's the summer of 2023, and we have some excited, young interns joining us to help on Project RiverWatch.
+* **Adhish Chakravorty** is currently an Undergrad at the University of Southern California majoring in Computer Science. He brings with him several years of work experience, research work and community services. 
+* **Tanuj Dargan** has a Masters in Computer Engineering from Trinity College, Dublin. He also has several years of work experience and community services.
+
+
