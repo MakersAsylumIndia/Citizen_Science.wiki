@@ -30,7 +30,7 @@ Here's what the results of our first data collection exercise looks like.
 
 ### Welcome the Interns !!
 It's the summer of 2023, and we have some excited, young interns joining us to help on Project RiverWatch.
-* **Adhish Chakravorty** is currently an Undergrad at the University of Southern California majoring in Computer Science. He brings with him several years of work experience, research work and community services. 
+* **[Adhish Chakravorty](https://github.com/NxtGenLegend)** is currently an Undergrad at the University of Southern California majoring in Computer Science. He brings with him several years of work experience, research work and community services. 
 * **[Tanuj Dargan](https://github.com/tanujdargan/tanujdargan)** has a Masters in Computer Engineering from Trinity College, Dublin. He also has several years of work experience and community services.
 
 
